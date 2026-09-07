@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeDCraft｜医療現場の課題をテクノロジーで解決する学生チーム</title>
+<meta name="description" content="MeDCraftは、医療現場の課題をテクノロジーで解決することを目指す東京大学の学生チームです。課題発見から設計・開発・社会実装までの全工程に取り組んでいます。">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="MeDCraft｜医療現場の課題をテクノロジーで解決する学生チーム">
+<meta property="og:description" content="医療従事者へのヒアリングから始め、AI・アプリ・デバイスのプロトタイプを開発。課題発見から社会実装までを学生が一貫して手がけます。">
+<meta property="og:image" content="assets/images/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html">
+      <span>MeD<span class="brand__mark">Craft</span></span>
+      <span class="brand__sub">UTokyo</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false"
+            aria-controls="site-nav" aria-label="メニューを開閉">☰</button>
+
+    <nav class="nav" id="site-nav" aria-label="メインナビゲーション">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#members">Members</a>
+      <a class="nav__cta" href="#join">メンバー募集</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <div>
+        <span class="hero__eyebrow">東京大学　学生プロジェクトチーム</span>
+        <h1 class="hero__title">
+          医療現場の課題を、<br><em>テクノロジー</em>で解決する。
+        </h1>
+        <p class="hero__lead">
+          MeDCraft は、医師や看護師へのヒアリングから出発し、AI・アプリ・デバイスの
+          プロトタイプをつくる学生チームです。課題発見から社会実装までの全工程を、
+          自分たちの手で回しています。
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">プロジェクトを見る</a>
+          <a class="btn btn--ghost" href="#join">メンバー募集について</a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <!-- TODO: assets/images/hero.jpg に活動写真を配置 -->
+        <img src="assets/images/hero.jpg" alt="MeDCraft の活動風景" loading="eager"
+             onerror="this.style.display='none'">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRESS BAND (Asahi Shimbun) ============ -->
+  <aside class="press-band" aria-label="メディア掲載">
+    <div class="wrap press-band__inner">
+      <div class="press-band__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9h4"/>
+          <path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z"/>
+        </svg>
+      </div>
+
+      <div class="press-band__body">
+        <span class="press-band__tag">MEDIA ─ 朝日新聞に掲載されました</span>
+        <p class="press-band__title">
+          <!-- TODO: 記事の正式な見出しに差し替え -->
+          朝日新聞デジタルで MeDCraft の活動が紹介されました
+        </p>
+        <p class="press-band__meta">朝日新聞デジタル ／ 2025年9月4日</p>
+      </div>
+
+      <a class="press-band__link"
+         href="https://www.asahi.com/articles/ASV942T4QV94UTIL00DM.html"
+         target="_blank" rel="noopener noreferrer">
+        記事を読む
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+          <path d="M15 3h6v6M10 14 21 3"/>
+        </svg>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="sec-head">
+            <span class="sec-label">About</span>
+            <h2 class="sec-title">MeDCraft とは</h2>
+          </div>
+
+          <div class="prose">
+            <p>
+              <strong>MeDCraft は、医療現場の課題をテクノロジーで解決することを目指す学生チームです。</strong>
+              私たちの活動は、医師や看護師へのヒアリングから始まります。現場に足を運び、
+              そこで実際に起きている困りごとを自分たちの目と耳で確かめたうえで、
+              AI・アプリケーション・デバイスといった形でプロトタイプを開発しています。
+            </p>
+            <p>
+              大きな特徴は、<strong>課題発見 → 設計 → 開発 → 社会実装</strong>という一連の流れを、
+              座学ではなく実践として一貫して経験できることです。技術を学ぶだけでも、
+              医療を学ぶだけでもなく、その間をつなぐところに私たちの活動があります。
+            </p>
+            <p>
+              工学・医学・看護・情報・生物など、多様なバックグラウンドを持つメンバーが集まり、
+              <strong>実際に医療現場で使われるプロダクト</strong>を目指してチームで開発を進めています。
+            </p>
+          </div>
+        </div>
+
+        <ul class="fact-list reveal">
+          <li>
+            <div class="fact-k">Base</div>
+            <div class="fact-v">東京大学</div>
+          </li>
+          <li>
+            <div class="fact-k">Field</div>
+            <div class="fact-v">医療 × AI・アプリ・デバイス</div>
+          </li>
+          <li>
+            <div class="fact-k">Backgrounds</div>
+            <div class="fact-v">工学・医学・看護・情報・生物</div>
+          </li>
+          <li>
+            <div class="fact-k">Approach</div>
+            <div class="fact-v">課題発見から社会実装まで一貫して</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section section--subtle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">Process</span>
+        <h2 class="sec-title">活動の流れ</h2>
+        <p class="sec-lead">
+          思いつきから作り始めるのではなく、現場を見ることから始めます。
+          つくったものを現場に戻して確かめるまでが、ひとつのサイクルです。
+        </p>
+      </div>
+
+      <ol class="steps">
+        <li class="reveal">
+          <h3>現場を訪ねる</h3>
+          <p>病院や医療施設を訪問し、実際の業務の流れをその場で観察します。</p>
+        </li>
+        <li class="reveal">
+          <h3>ヒアリングする</h3>
+          <p>医師・看護師へのインタビューを重ね、本当に解くべき課題を見極めます。</p>
+        </li>
+        <li class="reveal">
+          <h3>つくる</h3>
+          <p>AI・アプリ・デバイスとして設計し、チームでプロトタイプを開発します。</p>
+        </li>
+        <li class="reveal">
+          <h3>現場に返す</h3>
+          <p>実際に使ってもらい、フィードバックをもとに改良して社会実装を目指します。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">Projects</span>
+        <h2 class="sec-title">進行中のプロジェクト</h2>
+        <p class="sec-lead">
+          現在、2つのプロジェクトが動いています。それぞれ異なる現場の課題から出発しています。
+        </p>
+      </div>
+
+      <div class="project-grid">
+
+        <!-- REACH -->
+        <a class="pcard reveal" href="projects/reach.html">
+          <div class="pcard__media">
+            <!-- TODO: assets/images/reach-cover.jpg -->
+            <img src="assets/images/reach-cover.jpg" alt=""
+                 loading="lazy" onerror="this.style.display='none'">
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__kicker">Project 01</span>
+            <h3 class="pcard__title">REACH</h3>
+            <p class="pcard__desc">
+              <!-- TODO: REACH の概要を1〜2行で -->
+              プロジェクトの概要をここに記載します。どの現場の、誰の、どんな課題に
+              取り組んでいるのかを2行程度で伝えます。
+            </p>
+            <div class="tags">
+              <span class="tag">タグ1</span>
+              <span class="tag">タグ2</span>
+              <span class="tag">タグ3</span>
+            </div>
+            <span class="pcard__more">詳しく見る</span>
+          </div>
+        </a>
+
+        <!-- 川崎 -->
+        <a class="pcard reveal" href="projects/kawasaki.html">
+          <div class="pcard__media">
+            <!-- TODO: assets/images/kawasaki-cover.jpg -->
+            <img src="assets/images/kawasaki-cover.jpg" alt=""
+                 loading="lazy" onerror="this.style.display='none'">
+          </div>
+          <div class="pcard__body">
+            <span class="pcard__kicker">Project 02</span>
+            <h3 class="pcard__title">川崎プロジェクト</h3>
+            <p class="pcard__desc">
+              <!-- TODO: 川崎プロジェクトの概要を1〜2行で -->
+              プロジェクトの概要をここに記載します。どの現場の、誰の、どんな課題に
+              取り組んでいるのかを2行程度で伝えます。
+            </p>
+            <div class="tags">
+              <span class="tag">タグ1</span>
+              <span class="tag">タグ2</span>
+              <span class="tag">タグ3</span>
+            </div>
+            <span class="pcard__more">詳しく見る</span>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- 過去のプロジェクト -->
+      <div class="past reveal">
+        <h3 class="past__head">これまでに取り組んだテーマ</h3>
+        <ul class="past__list">
+          <li>
+            <h4>看護支援 AI</h4>
+            <p>看護業務の負担軽減を目指した AI システム。</p>
+          </li>
+          <li>
+            <h4>チャット型ナースコール</h4>
+            <p>従来のナースコールをチャット形式に置き換える試み。</p>
+          </li>
+          <li>
+            <h4>服薬アドヒアランスデバイス</h4>
+            <p>患者の服薬継続を支えるデバイスの開発。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section class="section section--subtle" id="achievements">
+    <div class="wrap-narrow">
+      <div class="sec-head reveal">
+        <span class="sec-label">Achievements</span>
+        <h2 class="sec-title">実績・受賞</h2>
+      </div>
+
+      <ul class="awards">
+        <li class="reveal">
+          <div class="awards__when">2025.09</div>
+          <div>
+            <div class="awards__what">
+              朝日新聞デジタルに掲載
+              <span class="badge-press">MEDIA</span>
+            </div>
+            <p class="awards__note">
+              MeDCraft の活動が朝日新聞デジタルで紹介されました。
+              <a href="https://www.asahi.com/articles/ASV942T4QV94UTIL00DM.html"
+                 target="_blank" rel="noopener noreferrer">記事を読む →</a>
+            </p>
+          </div>
+        </li>
+
+        <li class="reveal">
+          <div class="awards__when">受賞</div>
+          <div>
+            <div class="awards__what">JST COI-NEXT CHANGE ピッチコンテスト　最優秀賞</div>
+            <p class="awards__note">全国規模のピッチコンテストで最優秀賞を受賞しました。</p>
+          </div>
+        </li>
+
+        <li class="reveal">
+          <div class="awards__when">受賞</div>
+          <div>
+            <div class="awards__what">100Program プロジェクトコンテスト</div>
+            <p class="awards__note">
+              優秀賞・プロトタイピング賞・ソーシャルインパクト賞の3賞を受賞しました。
+            </p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ MEMBERS ============ -->
+  <section class="section" id="members">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">Members</span>
+        <h2 class="sec-title">メンバー</h2>
+        <p class="sec-lead">
+          学部・学年・専攻の異なるメンバーが、ひとつのチームとして開発に取り組んでいます。
+        </p>
+      </div>
+
+      <!-- TODO: 実数に差し替え -->
+      <div class="member-stats">
+        <div class="stat reveal">
+          <div class="stat__num">--</div>
+          <div class="stat__label">メンバー数</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat__num">--</div>
+          <div class="stat__label">所属学部・研究科</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat__num">--</div>
+          <div class="stat__label">進行中プロジェクト</div>
+        </div>
+      </div>
+
+      <div class="affil reveal">
+        <span>工学部</span>
+        <span>医学部</span>
+        <span>看護</span>
+        <span>情報</span>
+        <span>理学部</span>
+        <span>その他</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JOIN ============ -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="join reveal">
+        <h2>初心者、大歓迎です。</h2>
+        <p>
+          医療に関心がある人も、ものづくりに関心がある人も歓迎します。
+          専門知識よりも「やってみたい」という気持ちを大切にしています。
+          いま活動しているメンバーのほとんども、未経験からのスタートでした。
+        </p>
+        <div class="join__actions">
+          <!-- TODO: 応募フォームの URL に差し替え -->
+          <a class="btn btn--primary" href="#" target="_blank" rel="noopener noreferrer">
+            応募フォームへ
+          </a>
+          <!-- TODO: 連絡先メールアドレスに差し替え -->
+          <a class="btn btn--ghost" href="mailto:example@example.com">
+            メールで問い合わせる
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html">
+          <span>MeD<span class="brand__mark">Craft</span></span>
+        </a>
+        <p>
+          医療現場の課題をテクノロジーで解決することを目指す、
+          東京大学の学生プロジェクトチームです。
+        </p>
+      </div>
+
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#members">Members</a></li>
+          <li><a href="#join">メンバー募集</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Projects &amp; Links</h3>
+        <ul>
+          <li><a href="projects/reach.html">REACH</a></li>
+          <li><a href="projects/kawasaki.html">川崎プロジェクト</a></li>
+          <li>
+            <a href="https://bionano.t.u-tokyo.ac.jp/" target="_blank" rel="noopener noreferrer">
+              東京大学 一木研究室
+            </a>
+          </li>
+          <li>
+            <a href="https://www.asahi.com/articles/ASV942T4QV94UTIL00DM.html"
+               target="_blank" rel="noopener noreferrer">朝日新聞掲載記事</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> MeDCraft</span>
+      <span>The University of Tokyo</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
