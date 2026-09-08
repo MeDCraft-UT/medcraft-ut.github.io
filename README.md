@@ -1,5 +1,8 @@
 # MeDCraft 公式サイト
 
+**公開URL: https://medcraft-ut.github.io/**
+リポジトリ: https://github.com/MeDCraft-UT/medcraft-ut.github.io
+
 東京大学の学生プロジェクトチーム MeDCraft のウェブサイト。
 フレームワークなしの静的サイト。ビルド不要でそのまま公開できる。
 
@@ -24,10 +27,27 @@ python3 -m http.server 8000
 
 ブラウザで http://localhost:8000 を開く。
 
-## 公開する
+## 公開について
 
-GitHub Pages / Netlify / Vercel のいずれもリポジトリを繋ぐだけで公開できる。
-ビルドコマンドは不要、公開ディレクトリはリポジトリのルート。
+GitHub Pages で公開中。main ブランチのルートを配信している。
+
+## 更新のしかた
+
+ファイルを編集してから:
+
+```
+git add -A
+git commit -m "内容を更新"
+git push
+```
+
+push から1分ほどで https://medcraft-ut.github.io/ に反映される。
+
+## メンバーを追加する
+
+Organization https://github.com/MeDCraft-UT の Settings > People から招待する。
+無料プランでも人数制限はない。Owner を複数人にしておくと、
+代替わりのときにアカウントが宙に浮かない。
 
 ---
 
