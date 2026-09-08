@@ -787,6 +787,21 @@ ul, ol { margin: 0; padding: 0; }
   justify-content: center;
 }
 
+.join__mail {
+  margin-top: 22px;
+  font-size: .93rem;
+  color: rgba(255,255,255,.7);
+}
+.join__mail a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(255,255,255,.45);
+}
+.join__mail a:hover { text-decoration-color: #fff; }
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -819,6 +834,14 @@ ul, ol { margin: 0; padding: 0; }
   font-size: .92rem;
   max-width: 40ch;
   margin-top: 12px;
+}
+
+.footer-contact { margin-top: 14px !important; }
+.footer-contact a {
+  color: var(--brand);
+  font-weight: 600;
+  font-size: .92rem;
+  word-break: break-all;
 }
 
 .footer-bottom {

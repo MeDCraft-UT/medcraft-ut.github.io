@@ -95,10 +95,14 @@ grep -rn "TODO" index.html projects/
 `index.html` の Members セクション。
 メンバー数・所属数・進行中プロジェクト数が `--` のままになっている。
 
-### 4. 連絡先
+### 4. 応募フォーム
 
-`index.html` の Join セクション。
-応募フォームの URL と、問い合わせ先メールアドレス。
+連絡先メールアドレスは `medcraft.ut@gmail.com` で設定済み。
+Join セクションとフッター（全3ページ）に掲載している。
+
+応募フォーム（Google フォーム等）を用意したら、
+`index.html` の `.join__actions` 内にボタンを追加し、
+そちらを `btn--primary` にしてメールを `btn--ghost` に下げる。
 
 ### 5. 画像
 
