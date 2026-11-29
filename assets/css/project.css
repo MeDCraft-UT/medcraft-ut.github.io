@@ -317,7 +317,15 @@
   place-items: center;
 }
 .gallery__img img { width: 100%; height: 100%; object-fit: cover; }
-.gallery figcaption {
+.prototype-screen {
+  max-width: 32rem;
+  margin: 1.5rem 0 0;
+}
+.prototype-screen img {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.gallery figcaption, .prototype-screen figcaption {
   font-size: .84rem;
   color: var(--text-muted);
   margin-top: 9px;

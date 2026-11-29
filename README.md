@@ -11,7 +11,7 @@
 ```
 index.html               親ページ（トップ）
 projects/reach.html      子ページ：REACH
-projects/kawasaki.html   子ページ：川崎プロジェクト
+projects/kawasaki.html   子ページ：看護AI
 assets/css/style.css     全ページ共通スタイル
 assets/css/project.css   子ページ専用スタイル
 assets/js/main.js        ナビ開閉・スクロール表示
@@ -114,11 +114,11 @@ Join セクションとフッター（全3ページ）に掲載している。
 | `hero.jpg` | トップのメイン画像 | 1600×1200 |
 | `ogp.jpg` | SNS シェア画像 | 1200×630 |
 | `reach-cover.jpg` | REACH カード | 1200×675 |
-| `kawasaki-cover.jpg` | 川崎カード | 1200×675 |
+| `kawasaki-cover.jpg` | 看護AIカード | 1200×675 |
 | `reach-hero.jpg` | REACH ページ上部 | 1680×720 |
-| `kawasaki-hero.jpg` | 川崎ページ上部 | 1680×720 |
+| `kawasaki-hero.jpg` | 看護AIページ上部 | 1680×720 |
 | `reach-01〜03.jpg` | REACH ギャラリー | 1200×900 |
-| `kawasaki-01〜03.jpg` | 川崎ギャラリー | 1200×900 |
+| `kawasaki-01〜03.jpg` | 看護AIギャラリー | 1200×900 |
 
 `favicon.svg` は仮のロゴマーク。正式ロゴができたら差し替える。
 
